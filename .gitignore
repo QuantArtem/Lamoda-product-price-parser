@@ -1,0 +1,6 @@
+.venv/
+.idea/
+__pycache__/
+user_settings.json
+last_price.txt
+*.html
